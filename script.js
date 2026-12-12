@@ -1,12 +1,12 @@
 /* Massa de Teste: gerador e validador de CPF, CNPJ e EAN-13 para testes de software.
    JavaScript puro, sem bibliotecas e sem back-end.
-   O código está dividido pelos incrementos do projeto. */
+   O código está dividido em seções, da regra de negócio até as Web APIs. */
 
 "use strict";
 
 /* =====================================================================
-   Incremento 1: JS básico
-   Variáveis, tipos, operadores, condicionais, laços, funções, arrays e objetos.
+   1. Regras de negócio
+   Dígitos verificadores de CPF, CNPJ (numérico e alfanumérico) e EAN-13. Funções puras.
    ===================================================================== */
 
 // Região fiscal do CPF: o nono dígito indica onde ele foi emitido.
@@ -259,7 +259,7 @@ function validarQualquer(valor) {
 }
 
 /* =====================================================================
-   Incremento 2: DOM e eventos
+   2. Interface: DOM e eventos
    Formulários e interação sem recarregar a página.
    ===================================================================== */
 
@@ -440,7 +440,7 @@ el.cep.addEventListener("input", function () {
 });
 
 /* =====================================================================
-   Incremento 3: Persistência com localStorage
+   3. Persistência com localStorage
    Preferências (tipo, quantidade, região, máscara, tema) e histórico.
    ===================================================================== */
 
@@ -571,7 +571,7 @@ el.botaoTema.addEventListener("click", function () {
 });
 
 /* =====================================================================
-   Incremento 4: APIs com fetch, HTTP e JSON
+   4. APIs externas com fetch
    Random User (pessoa fictícia brasileira) e ViaCEP (endereço real).
    ===================================================================== */
 
@@ -630,7 +630,7 @@ async function buscarEndereco(cep) {
 }
 
 /* =====================================================================
-   Incremento 5: Assincronismo e concorrência
+   5. Requisições em paralelo
    async/await e Promise.all: pessoa e endereço são buscados ao mesmo tempo.
    ===================================================================== */
 
@@ -742,7 +742,7 @@ el.formCliente.addEventListener("submit", async function (evento) {
 });
 
 /* =====================================================================
-   Incremento 6: Web APIs do navegador
+   6. Web APIs do navegador
    Clipboard (copiar), Blob + download (exportar), File (importar para validar)
    e Web Share (compartilhar o cliente gerado).
    ===================================================================== */
