@@ -1,4 +1,8 @@
-# Massa de Teste
+# Massa de Teste (versão antiga)
+
+> **Esta versão foi descontinuada.** O Massa de Teste continua em React, com novidades como o gerador de cartões de crédito e débito:
+> **https://raitz-enzo.github.io/MassaDeTesteReact/** ([código](https://github.com/Raitz-Enzo/MassaDeTesteReact)).
+> Este repositório fica só como histórico.
 
 Gerador e validador de CPF, CNPJ (inclusive o novo CNPJ alfanumérico) e códigos de barras EAN-13 para quem testa software. Feito com HTML, CSS e JavaScript puro, sem bibliotecas e sem back-end.
 
